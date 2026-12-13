@@ -1,0 +1,48 @@
+/* TIDEBREAKERS page shell: centred 1280x800 canvas on a deep-sea backdrop. */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background: #06202c;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  padding: 0;
+}
+
+#stage {
+  width: min(1280px, 100vw);
+}
+
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1280 / 800;
+  background: #0a2e3e;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+#fallback {
+  color: #9db4c4;
+  font-size: 14px;
+  text-align: center;
+  margin: 6px 12px;
+}
+
+@media (max-height: 820px) {
+  #fallback {
+    display: none;
+  }
+}
